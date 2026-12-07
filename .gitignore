@@ -1,0 +1,19 @@
+# Keil / ARM build outputs
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.dep
+*.d
+*.lnp
+*.plg
+*.bak
+*.uvguix.*
+Objects/
+Listings/
+DebugConfig/
